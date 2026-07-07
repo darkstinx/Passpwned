@@ -26,7 +26,7 @@ Herramienta de línea de comandos en Python para comprobar si una contraseña ha
 ## Instalación
 
 ```bash
-git clone https://github.com/darkstinx/passpwned.git
+git clone https://github.com/darkstinx/Passpwned.git
 cd passpwned
 pip install requests rich
 ```
